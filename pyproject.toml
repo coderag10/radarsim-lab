@@ -52,7 +52,6 @@ target-version = "py311"
 select = ["E", "F", "I", "UP", "B", "N"]
 
 [tool.mypy]
-python_version = "3.11"
 strict = true
 packages = ["radarsim"]
 mypy_path = "src"
